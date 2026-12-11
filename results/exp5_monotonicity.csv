@@ -1,0 +1,3 @@
+g,n_alpha_0.9,n_alpha_0.95,n_alpha_0.99,non_increasing_in_alpha
+square,69,62,62,True
+identity,99,69,62,True

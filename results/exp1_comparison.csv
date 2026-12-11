@@ -1,0 +1,43 @@
+n,g_small,g_large,min_difference,holds
+2,square,identity,0.0,True
+2,identity,sqrt,-4.440892098500626e-16,True
+2,cube,square,-4.440892098500626e-16,True
+2,sqrt,quartic_root,0.0,True
+2,identity,identity(Cor 2.4),0.0,True
+2,square,identity(Cor 2.4),0.0,True
+2,cube,identity(Cor 2.4),0.0,True
+3,square,identity,-4.440892098500626e-16,True
+3,identity,sqrt,-1.1102230246251565e-16,True
+3,cube,square,-4.440892098500626e-16,True
+3,sqrt,quartic_root,-1.1102230246251565e-16,True
+3,identity,identity(Cor 2.4),0.0,True
+3,square,identity(Cor 2.4),-4.440892098500626e-16,True
+3,cube,identity(Cor 2.4),-4.440892098500626e-16,True
+5,square,identity,-1.1102230246251565e-16,True
+5,identity,sqrt,-4.440892098500626e-16,True
+5,cube,square,-4.440892098500626e-16,True
+5,sqrt,quartic_root,-4.440892098500626e-16,True
+5,identity,identity(Cor 2.4),0.0,True
+5,square,identity(Cor 2.4),-1.1102230246251565e-16,True
+5,cube,identity(Cor 2.4),-1.1102230246251565e-16,True
+10,square,identity,-4.440892098500626e-16,True
+10,identity,sqrt,-4.440892098500626e-16,True
+10,cube,square,-4.440892098500626e-16,True
+10,sqrt,quartic_root,-4.440892098500626e-16,True
+10,identity,identity(Cor 2.4),0.0,True
+10,square,identity(Cor 2.4),-4.440892098500626e-16,True
+10,cube,identity(Cor 2.4),-4.440892098500626e-16,True
+29,square,identity,-8.881784197001252e-16,True
+29,identity,sqrt,-8.881784197001252e-16,True
+29,cube,square,-4.440892098500626e-16,True
+29,sqrt,quartic_root,-8.881784197001252e-16,True
+29,identity,identity(Cor 2.4),0.0,True
+29,square,identity(Cor 2.4),-8.881784197001252e-16,True
+29,cube,identity(Cor 2.4),-8.881784197001252e-16,True
+50,square,identity,-1.3322676295501878e-15,True
+50,identity,sqrt,-1.7763568394002505e-15,True
+50,cube,square,-8.881784197001252e-16,True
+50,sqrt,quartic_root,-1.7763568394002505e-15,True
+50,identity,identity(Cor 2.4),0.0,True
+50,square,identity(Cor 2.4),-1.3322676295501878e-15,True
+50,cube,identity(Cor 2.4),-1.3322676295501878e-15,True

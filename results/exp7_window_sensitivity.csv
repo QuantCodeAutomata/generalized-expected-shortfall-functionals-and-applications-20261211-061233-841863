@@ -1,0 +1,6 @@
+window_d,n_detections,feb_2018_detected,covid_2020_detected,episode_2021_2022_detected,aug_2024_detected,outside_named_episodes,feb_2_2018_flagged,n_equal_rolling_max_rule,threshold_equals_rolling_max
+10,249,True,True,True,True,152,True,249,True
+20,145,True,True,True,True,83,True,145,True
+30,109,True,True,True,True,63,True,109,True
+60,69,True,True,True,True,37,True,61,False
+90,54,True,True,True,True,27,True,42,False

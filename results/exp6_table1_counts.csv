@@ -1,0 +1,6 @@
+,GES-linear,GES-square,Isolation Forest,Modified Z-score,POT
+GES-linear,69,62,27,56,27
+GES-square,62,62,26,54,25
+Isolation Forest,27,26,37,34,33
+Modified Z-score,56,54,34,104,35
+POT,27,25,33,35,40

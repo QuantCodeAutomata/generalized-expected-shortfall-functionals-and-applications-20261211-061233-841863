@@ -1,0 +1,2 @@
+source,n_detections,feb_2_2018_flagged,threshold_equals_rolling_29d_max,no_lookahead,sample_rows,first_sample_date
+Yahoo Finance ^VIX,109,True,True,True,1761,2018-01-02

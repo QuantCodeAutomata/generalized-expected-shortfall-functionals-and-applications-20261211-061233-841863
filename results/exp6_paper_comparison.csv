@@ -1,0 +1,16 @@
+row,column,overlap,paper_overlap,relative_difference
+GES-linear,GES-square,62,58,0.06896551724137931
+GES-linear,Isolation Forest,27,34,-0.20588235294117646
+GES-linear,Modified Z-score,56,56,0.0
+GES-linear,POT,27,41,-0.34146341463414637
+GES-square,Isolation Forest,26,31,-0.16129032258064516
+GES-square,Modified Z-score,54,51,0.058823529411764705
+GES-square,POT,25,35,-0.2857142857142857
+Isolation Forest,Modified Z-score,34,42,-0.19047619047619047
+Isolation Forest,POT,33,22,0.5
+Modified Z-score,POT,35,51,-0.3137254901960784
+GES-linear,GES-linear,69,69,0.0
+GES-square,GES-square,62,58,0.06896551724137931
+Isolation Forest,Isolation Forest,37,49,-0.24489795918367346
+Modified Z-score,Modified Z-score,104,110,-0.05454545454545454
+POT,POT,40,156,-0.7435897435897436

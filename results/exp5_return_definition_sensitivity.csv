@@ -1,0 +1,5 @@
+return_definition,g,alpha,count
+simple,identity,0.95,69
+simple,square,0.95,62
+log,identity,0.95,76
+log,square,0.95,61

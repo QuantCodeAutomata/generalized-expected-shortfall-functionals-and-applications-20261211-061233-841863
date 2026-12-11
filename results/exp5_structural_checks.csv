@@ -1,0 +1,4 @@
+alpha,min_threshold_square_minus_identity,square_detections_subset_of_identity,n_identity,n_square,n_common,square_threshold_equals_rolling_max,identity_threshold_equals_rolling_max
+0.9,0.0006631751459894863,True,99,69,69,False,False
+0.95,1.1797544604202903e-05,True,69,62,62,True,False
+0.99,0.0,True,62,62,62,True,True
